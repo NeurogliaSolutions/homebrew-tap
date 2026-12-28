@@ -1,24 +1,24 @@
 class Nspace < Formula
   desc "CLI oficial de Neuroglia Space para editar Espacios y diapositivas"
   homepage "https://neuroglia.space"
-  version "0.2.0"
+  version "0.2.1"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.0/nspace-darwin-arm64", using: :nounzip
-      sha256 "d8ebeddbeb757013632fc89d6111b4cc6c6fa73dd117799bb28880bfa66bf1a1"
+      url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.1/nspace-darwin-arm64", using: :nounzip
+      sha256 "d0ba928dc207344b0a5ce74b8e31b1aa944ceb346dcef908891a1cc5bc61ac79"
     end
     on_intel do
-      url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.0/nspace-darwin-x64", using: :nounzip
-      sha256 "05034bd8f3850ef4435ca88fa23f40487da18d1e1870c270cdfad7f50d3424a9"
+      url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.1/nspace-darwin-x64", using: :nounzip
+      sha256 "475347e820321e9539bad10252901807f65a868cc2281a6f37e179797cb7a648"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.0/nspace-linux-x64", using: :nounzip
-    sha256 "b79cd7de448da2952bced0445acf65992e601c5fdfa8b959230d23ba4306f84e"
+    url "https://github.com/NeurogliaSolutions/nspace/releases/download/v0.2.1/nspace-linux-x64", using: :nounzip
+    sha256 "9f2b679ffe6083557bf476fa31be9ffbd7ce00538d4e3f067f11b85cb61a0d24"
   end
 
   def install
